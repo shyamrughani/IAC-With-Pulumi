@@ -1,0 +1,3 @@
+name: dev-environment
+runtime: nodejs
+description: Dev environment with 2 EC2 instances, RDS MySQL, and S3 bucket
